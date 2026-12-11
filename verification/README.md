@@ -1,5 +1,6 @@
 # Verification inventory
 
+- `results/clo4_dynamic_pilot/checks.json`: cosine-decay and homogeneous-relaxation reduced-limit results; source is `launchers/clo4_dynamic_pilot.py`.
 - `results/fenics_clo4_film/`: independent FEM/FVM comparison and exact saved fields.
 - `results/clo4_film_accuracy/`: finite-volume resolution and tolerance checks.
 - `results/fenics_film_energy/checks.json`: original seven-run verification gate (historical scope).

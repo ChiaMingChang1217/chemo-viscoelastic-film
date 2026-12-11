@@ -1,0 +1,40 @@
+{
+  "status": "REDUCED_SMALL_STRAIN_MECHANISM_PILOT_NOT_MATERIAL_VALIDATION",
+  "checks": {
+    "mass": true,
+    "rest_energy_on": true,
+    "nonnegative_dissipation_on": true,
+    "within_increment_window": true,
+    "cosine_decay": true,
+    "uniform_relaxation": true,
+    "paired_effect_mesh_abs_percentage_points": true
+  },
+  "cosine_error": 4.726701520407772e-06,
+  "relaxation_error": 8.164222631279472e-10,
+  "assumed_Einf_Pa": 542286948.2826123,
+  "concentration_scale_mol_m3": 248.7424717588255,
+  "Kmix": 38.30701345300884,
+  "Keq": 0.48223368993576005,
+  "Ktotal": 38.7892471429446,
+  "refinement": [
+    {
+      "cells": 40,
+      "H": 120.59439419896195,
+      "S": 7631007.052610446,
+      "H_reduction_pct": 1.7820874034006673
+    },
+    {
+      "cells": 80,
+      "H": 122.14189610203721,
+      "S": 7661920.032753773,
+      "H_reduction_pct": 1.7810205070437513
+    },
+    {
+      "cells": 160,
+      "H": 122.91565420287229,
+      "S": 7677470.086098456,
+      "H_reduction_pct": 1.78048781356146
+    }
+  ],
+  "script_sha256": "7a933e75cf3240e2c222a0059bb4987f408e5b42ec4ac122b5b7440a71ae1516"
+}

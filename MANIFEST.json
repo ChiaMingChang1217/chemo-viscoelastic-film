@@ -59,6 +59,7 @@
   "figures/README.md": "f9618a6d91473a6c92f61900a33d7ab3ae4e09ef05efdc072631587d0ed41c10",
   "figures/reproduce.py": "a9b37eb4db3454ac7d37e246107e8648f520f5bf7c1c17022cdba716c6517e54",
   "launchers/check_film_accuracy.py": "04fcf8ff0f7be668313230ca036363765cb180ecaa5dbc0c5ba935ac6a5cadf9",
+  "launchers/clo4_dynamic_pilot.py": "7a933e75cf3240e2c222a0059bb4987f408e5b42ec4ac122b5b7440a71ae1516",
   "launchers/clo4_film_benchmark.py": "9e94488609a3f84eead82ea379fed25443fe88c8b81b832bdfaa2d7fb05d506e",
   "launchers/clo4_finite_film.py": "70604bb637b868e575ff7f458271081715dd565eaa900bee28b63344a80c2dc0",
   "launchers/fenics_clo4_film.py": "6d9f3ac102ab5bea370b92a754566b06f05cff3902fbbc0a7dc1047286a045e4",
@@ -90,6 +91,9 @@
   "manuscript_20261211/data/refinement_review.csv": "9e86ec042de13fbcb276bc73e0efd6d772a7b418391bdff4f5c1dd2a094390cd",
   "manuscript_20261211/data/same_time_metrics.csv": "a6731d179e0e9893596aa7a5c0a4bd043e2365370e7c9fb57de6c29e8cee4833",
   "manuscript_20261211/data/training_cv.csv": "14ec11fb02c456854856e47cc9f94f24e7c16d103912947705ca4d3f2fb233c9",
+  "results/clo4_dynamic_pilot/case_summary.csv": "a4b9be80e6922aa12f142a142e560010389b2f0574707359016ce2513bef418f",
+  "results/clo4_dynamic_pilot/checks.json": "695b0852ea7603f2d8922f42e6daa1c826c50e69a1bcd9762fce3829c3b33678",
+  "results/clo4_dynamic_pilot/mesh_check.csv": "18385676956b2c544161b556d25a471826edaba6fbd29a52fd0015ebd5fded1e",
   "results/clo4_film_accuracy/checks.json": "04dd7c86e24f7ffc6fb43e49844ae1eb4d2324310709cd8ded3e1dc52ddebee1",
   "results/clo4_film_accuracy/mesh.csv": "47bca59916587b6794da3a5c918efe1eba7c7013bfc31c39b6f2e1d57ec9b06d",
   "results/clo4_film_accuracy/n24_on0_tol2e-08_cap0.025.csv": "896e13eb66374b1fea89fe1bd28da957567df6e8cd5b2dc22bb825359fa14bd9",
@@ -214,7 +218,7 @@
   "results/film_story/same_time_metrics.csv": "a6731d179e0e9893596aa7a5c0a4bd043e2365370e7c9fb57de6c29e8cee4833",
   "results/film_story/surrogate.joblib": "2f9f5cf86c60cda0a24aedf5d4a25b756b88444dcee0935d1a250a6d4e8e6d2f",
   "results/film_story/training_cv.csv": "14ec11fb02c456854856e47cc9f94f24e7c16d103912947705ca4d3f2fb233c9",
-  "verification/README.md": "5e624925ee5b51646b9dc825fe78f3aded24c8480beb16c1d9ad79e4390a4ce8",
+  "verification/README.md": "946c28fedd330ff47a0e48052f21e84aa101a0596793fdbad2209eead0383a40",
   "verification/check_archive.py": "929752d01d02515e04513df45e63f53ede06ba1dfd78904799765185af80f612",
   "verification/reproduction_check.json": "e37ae42ffc595c1e5f4374e034dd73460dab0d228e4fbd891e97091aa35c6bdc"
 }
