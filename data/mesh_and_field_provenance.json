@@ -1,0 +1,6 @@
+{
+  "mesh": "Uniform interval nodes from the production mesh constructor, checked against all saved cell centers. Lateral extent is illustrative, not a 2D mesh.",
+  "fields": "n96_dt0.0025_g0.25_De0.316228_on0 and on1/fields.npz",
+  "time_1": "Exact insertion endpoint",
+  "time_2": "Linear interpolation in time of saved fields; no additional FEM solve"
+}

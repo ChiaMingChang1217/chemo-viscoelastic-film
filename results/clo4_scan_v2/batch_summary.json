@@ -1,0 +1,10 @@
+{
+  "total": 820,
+  "completed": 820,
+  "failed": [],
+  "paired": 410,
+  "elapsed_s": 536.0550820049999,
+  "flagged_pairs": 0,
+  "flagged_refinements": 0,
+  "status": "EXPLORATORY_NOT_MATERIAL_VALIDATED"
+}

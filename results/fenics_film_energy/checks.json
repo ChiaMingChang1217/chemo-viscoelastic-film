@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "all_seven_completed": true,
+    "mass": true,
+    "positive_stretch": true,
+    "nonnegative_dissipation": true,
+    "rest_energy_no_growth_above_roundoff": true,
+    "energy_defect_decreases": true,
+    "finest_baseline_energy_under_0p25pct": true,
+    "corner_energy_under_0p5pct": true
+  },
+  "scope": "Local on-only 24-cell verification; not full parameter accuracy",
+  "source_hashes": [
+    "1f06a3caf2c16299a8ebc4e9d2468c955f944b5f905cf70e1188dd288d3de66d"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "CONDITIONAL_CALIBRATION_ONLY",
+  "source_doi": "10.1016/j.electacta.2019.05.166",
+  "not_raw_experimental_points": true,
+  "not_FEM": true,
+  "not_dynamic_validation": true,
+  "assumed_stress_free_reference_V_SHE": 0.4,
+  "conditional_E_Pa": 542286948.2826123,
+  "endpoint_concentration_increment_mol_m3": 994.969887035302,
+  "endpoint_published_slope_stress_Pa": -14688000.0,
+  "endpoint_finite_strain_stress_Pa": -14515132.745711705,
+  "endpoint_model_vs_slope_relative_difference": -0.011769284741850128,
+  "endpoint_thickness_increment": 0.03756316793209935,
+  "conditional_total_curvature_J_m3_mol2": 38.7892471429446,
+  "conditional_mechanical_curvature_J_m3_mol2": 0.48223368993576005,
+  "conditional_intrinsic_curvature_J_m3_mol2": 38.30701345300884,
+  "small_strain_relative_errors": [
+    1.231429981962684e-05,
+    1.2313896827764736e-06,
+    1.2348417299801184e-07
+  ],
+  "energy_derivative_relative_error": 8.474602131158804e-10,
+  "checks": {
+    "zero_charge_zero_stress": true,
+    "normal_traction_below_0p01_Pa": true,
+    "small_strain_relative_error_below_1e_5": true,
+    "small_strain_error_decreases": true,
+    "energy_derivative_stress_error_below_1e_6": true,
+    "positive_thickness": true,
+    "conditional_mixing_curvature_positive": true
+  },
+  "missing": [
+    "same-system D",
+    "low-frequency relaxation spectrum",
+    "reference prestress and ion inventory",
+    "independent swelling measurement"
+  ],
+  "script_sha256": "9e94488609a3f84eead82ea379fed25443fe88c8b81b832bdfaa2d7fb05d506e",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.26.4"
+}

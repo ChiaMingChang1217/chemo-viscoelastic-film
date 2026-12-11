@@ -1,0 +1,74 @@
+[
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De0.1_on0/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "26e401a14faa269408551e3c8aeb9ed0ffdc2e543d8a0bd51eb2fd4a7220e89c",
+    "published_sha256": "26e401a14faa269408551e3c8aeb9ed0ffdc2e543d8a0bd51eb2fd4a7220e89c"
+  },
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De0.1_on1/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "1b83703914c90b14b75e2655418473c485f5d30046226bfc259d990f4cfc768c",
+    "published_sha256": "1b83703914c90b14b75e2655418473c485f5d30046226bfc259d990f4cfc768c"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De0.1_on0/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "2f9832f01fe87a73b1298ed9cc26fc1bcae6c2669ba24161d1215556c915a72e",
+    "published_sha256": "95277956af74c8061c7ae468269ecc4c38c798c57bd0f61f937c5fa8fe7a632f"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De0.1_on1/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "284af22c87400264adda27a01359096bc69e73b59ff0ff1d72156b32035e8ac4",
+    "published_sha256": "42c2675db53f418b112cb091d313b69eb5bf00bff20735c9031a9645ab9100ec"
+  },
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De0.316228_on0/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "ae5701b10a96a9b3ef7be4b2e313145a0a68cc97994f4a56fba3cca0888a9bf6",
+    "published_sha256": "ae5701b10a96a9b3ef7be4b2e313145a0a68cc97994f4a56fba3cca0888a9bf6"
+  },
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De0.316228_on1/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "5af8d78385d6daa3fbdbcd05139fd0c59da2bf9f3b5cc37d0b6c15be82dc8912",
+    "published_sha256": "5af8d78385d6daa3fbdbcd05139fd0c59da2bf9f3b5cc37d0b6c15be82dc8912"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De0.316228_on0/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "3ff8008303653c6e8df900d2c3afb715f47c3c911ce48dd2c852fdce662c5a58",
+    "published_sha256": "311f1665f06cdc4bb13f57392741a4ef6c95994c75dbea8ddaca514bc24bbf5b"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De0.316228_on1/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "74065ba838a92acbaf7fa2b4ab1c10e5b8e0cd0e0741a60a74d24ae4f95c2bcd",
+    "published_sha256": "65939d8dff3da791d8b381bea2cc694eac743e8c0673600861beb84147bb4bf1"
+  },
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De1_on0/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "0de5ce62e5399db03333a7f7ab953da6970b8e74d7d637ac9168a0263e9d616a",
+    "published_sha256": "0de5ce62e5399db03333a7f7ab953da6970b8e74d7d637ac9168a0263e9d616a"
+  },
+  {
+    "path": "results/fenics_film_energy/n96_dt0.0025_g0.25_De1_on1/fields.npz",
+    "selection": "Complete stored time history, unchanged",
+    "original_sha256": "aee0e6621f3889c819179e9150fc6b92852a8275ab37868bcb360d3aa0edc6b5",
+    "published_sha256": "aee0e6621f3889c819179e9150fc6b92852a8275ab37868bcb360d3aa0edc6b5"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De1_on0/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "290b8a9b45003a58fd5fbf6d87720dfb39cad689156b81a2bde6f9a3fb484e0e",
+    "published_sha256": "0b1d50df40b1c72e74f8f55bd7f6bb768515b200de950c81e512bd6aa39a1313"
+  },
+  {
+    "path": "results/fenics_film_energy/n192_dt0.00125_g0.25_De1_on1/fields.npz",
+    "selection": "Exact stored insertion-endpoint frame only; full history.csv retained",
+    "original_sha256": "703e524979eefa25f660aab331d834d71e0e25134df8f2c3a22193c602bd7633",
+    "published_sha256": "3528e83e173f3212b95016b8a82150ce5014600a210484162b94994a4327f55d"
+  }
+]

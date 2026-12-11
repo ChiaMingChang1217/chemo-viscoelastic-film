@@ -1,0 +1,29 @@
+{
+  "completed_checked": 820,
+  "new_pairs": 400,
+  "combined_pairs": 481,
+  "issues": [],
+  "current_source_matches": true,
+  "max_mass_error": 2.55351295663786e-14,
+  "max_on_energy_relative": 0.0018693634600384984,
+  "extrema": {
+    "H_reduction_pct": {
+      "min": 1.2440873159859644,
+      "g_at_min": 0.8,
+      "De_at_min": 0.1,
+      "max": 4.518218174413358
+    },
+    "S_reduction_pct": {
+      "min": 0.10275964495215506,
+      "g_at_min": 0.25,
+      "De_at_min": 0.316228,
+      "max": 1.1146947475468294
+    }
+  },
+  "refinement_max": {
+    "H_relative_difference": 0.00529760312015648,
+    "S_relative_difference": 0.001965201265389127,
+    "H_effect_difference_pp": 0.002575333253063139,
+    "S_effect_difference_pp": 0.0060893432857644925
+  }
+}

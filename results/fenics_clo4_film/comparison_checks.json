@@ -1,0 +1,14 @@
+{
+  "checks": {
+    "mass": true,
+    "positive_stretch": true,
+    "fine_endpoint_H_error_under_0p01pct": true,
+    "fine_peak_stress_error_under_0p1pct": true,
+    "fine_c_profile_under_0p001_scale": true,
+    "fine_stress_profile_under_0p1pct": true
+  },
+  "H_reduction_pct": 1.784627685782203,
+  "S_reduction_pct": 0.37057040321852863,
+  "fenics_source_sha256": "6d9f3ac102ab5bea370b92a754566b06f05cff3902fbbc0a7dc1047286a045e4",
+  "scope": "g=.5, De=1, amplitude=1; not a full scan or experimental validation"
+}

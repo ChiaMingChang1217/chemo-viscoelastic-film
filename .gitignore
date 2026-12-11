@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.lock
+.DS_Store
+manuscript_20261211/figures/
+MRC_submission_20261211/
+results/film_story/*.png
+results/film_story/*.pdf
+results/film_story/*.svg

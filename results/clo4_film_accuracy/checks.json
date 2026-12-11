@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "mass": true,
+    "traction": true,
+    "coupled_energy_balance": true,
+    "mesh_H_under_2pct": true,
+    "mesh_S_under_1pct": true,
+    "paired_H_under_0p02_percentage_points": true,
+    "paired_S_under_0p02_percentage_points": true,
+    "temporal_H_under_0p01pct": true,
+    "temporal_S_under_0p01pct": true
+  },
+  "mesh_H_relative_change": 0.01071386260020546,
+  "mesh_S_relative_change": 0.003440111219835895,
+  "max_coupled_energy_relative": 2.817689718382799e-07,
+  "script_sha256": "04fcf8ff0f7be668313230ca036363765cb180ecaa5dbc0c5ba935ac6a5cadf9",
+  "constitutive_sha256": "70604bb637b868e575ff7f458271081715dd565eaa900bee28b63344a80c2dc0"
+}

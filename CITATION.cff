@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this research archive and the exact commit used; manuscript author details are pending."
+title: "Chemo-viscoelastic constrained film: code and numerical data"
+type: software
+authors:
+  - name: "ChiaMingChang1217"
+repository-code: "https://github.com/ChiaMingChang1217/chemo-viscoelastic-film"
+url: "https://github.com/ChiaMingChang1217/chemo-viscoelastic-film"
+license: MIT
+keywords:
+  - finite deformation
+  - chemo-viscoelasticity
+  - constrained film
+  - stress memory
+  - Gaussian process

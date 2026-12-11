@@ -1,0 +1,132 @@
+{
+  "selected_model": "matern_1.0",
+  "train_groups": 320,
+  "test_groups": 80,
+  "cv_folds": 5,
+  "interpolation_outside_hull": 4,
+  "dataset_sha256": "0950431f740cd2d546c0bc3642124054dbab07093fcc57f43546c7e813339c8e",
+  "test_used_for_model_selection": false,
+  "caveat": "Preassigned computational holdout; outputs previously inspected in contour analysis. Not blind experimental validation.",
+  "metrics": [
+    {
+      "method": "selected_surrogate",
+      "region": "all",
+      "target": "H_reduction_pct",
+      "n": 80,
+      "MAE_percentage_points": 3.235842743230521e-05,
+      "RMSE_percentage_points": 0.0001231483153983208,
+      "max_error_percentage_points": 0.0009554185748092969,
+      "R2": 0.9999999501609251
+    },
+    {
+      "method": "selected_surrogate",
+      "region": "all",
+      "target": "S_reduction_pct",
+      "n": 80,
+      "MAE_percentage_points": 3.7405347730168e-05,
+      "RMSE_percentage_points": 0.0001382143910659909,
+      "max_error_percentage_points": 0.0009191742079513454,
+      "R2": 0.9999992546109558
+    },
+    {
+      "method": "selected_surrogate",
+      "region": "global",
+      "target": "H_reduction_pct",
+      "n": 60,
+      "MAE_percentage_points": 3.162977823982042e-05,
+      "RMSE_percentage_points": 0.00012869855538761907,
+      "max_error_percentage_points": 0.0009554185748092969,
+      "R2": 0.9999999555619045
+    },
+    {
+      "method": "selected_surrogate",
+      "region": "global",
+      "target": "S_reduction_pct",
+      "n": 60,
+      "MAE_percentage_points": 3.699438461283409e-05,
+      "RMSE_percentage_points": 0.00014611333158955764,
+      "max_error_percentage_points": 0.0009191742079513454,
+      "R2": 0.9999992058436458
+    },
+    {
+      "method": "selected_surrogate",
+      "region": "valley",
+      "target": "H_reduction_pct",
+      "n": 20,
+      "MAE_percentage_points": 3.45443750097596e-05,
+      "RMSE_percentage_points": 0.00010474767713508991,
+      "max_error_percentage_points": 0.0004436866682446805,
+      "R2": 0.9999998247782432
+    },
+    {
+      "method": "selected_surrogate",
+      "region": "valley",
+      "target": "S_reduction_pct",
+      "n": 20,
+      "MAE_percentage_points": 3.863823708216974e-05,
+      "RMSE_percentage_points": 0.00011120051522529292,
+      "max_error_percentage_points": 0.00038206580362118436,
+      "R2": 0.9999918093157124
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "all",
+      "target": "H_reduction_pct",
+      "n": 80,
+      "MAE_percentage_points": 0.004474331670744433,
+      "RMSE_percentage_points": 0.014786622323452936,
+      "max_error_percentage_points": 0.12683939398326904,
+      "R2": 0.9992814599466805
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "all",
+      "target": "S_reduction_pct",
+      "n": 80,
+      "MAE_percentage_points": 0.0016488995779822598,
+      "RMSE_percentage_points": 0.0038867381133425283,
+      "max_error_percentage_points": 0.02628981404342312,
+      "R2": 0.9994105499161212
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "global",
+      "target": "H_reduction_pct",
+      "n": 60,
+      "MAE_percentage_points": 0.0031287785840119265,
+      "RMSE_percentage_points": 0.004528065967467864,
+      "max_error_percentage_points": 0.01443326706311554,
+      "R2": 0.99994499102096
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "global",
+      "target": "S_reduction_pct",
+      "n": 60,
+      "MAE_percentage_points": 0.0015024371433373536,
+      "RMSE_percentage_points": 0.0037767538801608265,
+      "max_error_percentage_points": 0.02628981404342312,
+      "R2": 0.9994694043361663
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "valley",
+      "target": "H_reduction_pct",
+      "n": 20,
+      "MAE_percentage_points": 0.008510990930941953,
+      "RMSE_percentage_points": 0.02851432367650555,
+      "max_error_percentage_points": 0.12683939398326904,
+      "R2": 0.987015495577897
+    },
+    {
+      "method": "linear_interpolation_nearest_outside",
+      "region": "valley",
+      "target": "S_reduction_pct",
+      "n": 20,
+      "MAE_percentage_points": 0.0020882868819169786,
+      "RMSE_percentage_points": 0.0041994431812929865,
+      "max_error_percentage_points": 0.01713883766996105,
+      "R2": 0.9883187315002087
+    }
+  ]
+}

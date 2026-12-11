@@ -1,0 +1,3 @@
+# Surrogate reconstruction
+
+`../results/clo4_scan_v2/paired_effects.csv` contains 400 base locations (320 train, 80 test) plus excluded refinements. `../results/film_story/` contains CV scores, reserved predictions, metrics and the fitted model. Run `python machine_learning/reproduce.py` from the root. The script performs training-only five-fold selection and generates the archived diagnostics. The 80 preassigned test outputs were previously inspected during contour analysis, so evaluation is not described as fully blind. The initial 81 grid locations and refinement replicas are excluded from training and testing.

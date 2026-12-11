@@ -1,0 +1,20 @@
+{
+  "n": 192,
+  "dtmax": 0.00125,
+  "on": true,
+  "g": 0.25,
+  "De": 0.1,
+  "steps": 4832,
+  "dolfinx": "0.11.0.post0",
+  "source_sha256": "1f06a3caf2c16299a8ebc4e9d2468c955f944b5f905cf70e1188dd288d3de66d",
+  "energy_balance_relative": 0.0009558313699140089,
+  "energy_balance_applicable": true,
+  "rest_energy_max_increase": 8.614733815193176e-09,
+  "min_diffusion_diss": 0.0,
+  "min_viscous_diss": 0.0,
+  "mass_error": 1.7985612998927536e-14,
+  "normal_traction": 0.2063453264946311,
+  "min_stretch": 0.9999999999999999,
+  "H": 126.05000821025092,
+  "S": 5988780.641326848
+}

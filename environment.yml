@@ -1,0 +1,12 @@
+name: chemo-viscoelastic-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - matplotlib=3.9.2
+  - scikit-learn=1.5.1
+  - joblib=1.4.2
+# Analysis environment. Production FEM used DOLFINx 0.11.0.post0 in Linux/WSL.
+# DOLFINx is deliberately not silently replaced by a different conda version.
